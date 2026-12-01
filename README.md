@@ -1,9 +1,5 @@
    <div align="center">
       
-<img width="640" height="105" alt="image" src="https://github.com/user-attachments/assets/eeeb0ce3-1a5b-4af8-ab23-dbe1a28e167e" />
-
-
-
 
 
 
@@ -15,7 +11,7 @@
 
 
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Dancing+Script&size=44&pause=1000&color=D3F791&center=true&vCenter=true&width=435&lines=friends+can+change+us" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Dancing+Script&size=44&pause=1000&color=f0e1e3&center=true&vCenter=true&width=435&lines=like+you're+wearing+my+jeans" alt="Typing SVG" /></a>
 
 <img width="420" height="23" alt="tumblr_a276029e0135f74fae46adaa378074ed_5ae17c5e_400" src="https://github.com/user-attachments/assets/e520b72d-1740-4bcd-8001-9312dd212096" />
 ⠀⠀⠀
