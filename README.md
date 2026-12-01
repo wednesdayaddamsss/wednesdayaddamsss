@@ -9,7 +9,7 @@
 
  [p.cc](https://pronouns.cc/@mmk) for info⠀⠀⠀⠀⠀⠀|⠀⠀⠀⠀⠀⠀sign [ata](https://oxygvn.atabook.org)
   
-<img width="400" height="300" alt="tumblr_c8b510f030a22e4420339575d1425312_e23e276e_400" src="https://github.com/user-attachments/assets/5f7d40f3-d063-45cc-89af-80be8f6ee268" />
+<img width="800" height="620" alt="9d5daa31a1c83774d30b77a42c2baadd" src="https://github.com/user-attachments/assets/2ee2bb33-3f66-41c4-835f-b06550939ace" />
 
 
 
