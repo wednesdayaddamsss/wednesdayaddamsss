@@ -16,10 +16,6 @@
 
 
 
-<img width="420" height="23" alt="tumblr_c2f34775216159eb5c9ea0ac5363093e_76ad8010_400" src="https://github.com/user-attachments/assets/2221f299-4790-44df-98d3-60ee9cd00081" />
-
-
-
 [𝒶lt](https://github.com/tarasyummy)⠀⠀⠀⠀ 𓏵 ⠀⠀⠀⠀[𝓅rns.](https://en.pronouns.page/@oxygvn)⠀⠀⠀⠀ 𓏵 ⠀⠀⠀⠀[🎁𝓇entry](https://rentry.org/-wednesdayy)
 ⠀
 
